@@ -2,48 +2,80 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>For My Love ❤️</title>
+  <title>For You ❤️</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<section class="welcome">
-  <h1>Hi My Love 💕</h1>
+<!-- 💗 Floating Hearts -->
+<div class="hearts-container"></div>
+
+<!-- 🎉 Confetti -->
+<div class="confetti-container"></div>
+
+<!-- 🤪 Funny Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <p id="popupText"></p>
+    <button onclick="closePopup()">Okay 😭</button>
+  </div>
+</div>
+
+<!-- ❤️ WELCOME -->
+<section class="welcome center">
+  <h1>For You 💝</h1>
   <p>I made something special just for you</p>
-  <button onclick="scrollToSection('funny')">
-    Click if you love me 😌
-  </button>
+  <button onclick="scrollToSection('questions')">Start 😌</button>
 </section>
 
-<section id="funny" class="funny">
-  <h2>Reasons You Should Never Leave Me 😌</h2>
+<!-- 🤪 QUESTIONS (NOT CENTERED) -->
+<section id="questions" class="questions">
+  <h2>Very Serious Questions 😏</h2>
 
-  <ul>
-    <li>I share my food 🍕</li>
-    <li>I laugh at your bad jokes 😭</li>
-    <li>I look cute even when angry 😤</li>
-    <li>I chose YOU 💘</li>
-  </ul>
+  <div class="question-box">
+    <p>Who is the cutest human alive? 😌</p>
+    <button onclick="wrongAnswer()">Ryan Gosling</button>
+    <button onclick="correctAnswer()">YOU ❤️</button>
+    <button onclick="wrongAnswer()">Me (nice try)</button>
+  </div>
+
+  <div class="question-box">
+    <p>Who is always right? 😤</p>
+    <button onclick="correctAnswer()">YOU</button>
+    <button onclick="wrongAnswer()">Google</button>
+    <button onclick="wrongAnswer()">Logic</button>
+  </div>
+
+  <div class="question-box">
+    <p>Who do I love the most? 💘</p>
+    <button onclick="wrongAnswer()">Pizza</button>
+    <button onclick="correctAnswer()">YOU 🥹</button>
+    <button onclick="wrongAnswer()">Sleep</button>
+  </div>
+
+  <button onclick="scrollToSection('romantic')">Continue 💕</button>
 </section>
 
-<section class="romantic">
+<!-- 💌 ROMANTIC -->
+<section id="romantic" class="romantic center">
   <h2>Why I Love You ❤️</h2>
   <p id="typing"></p>
+  <button onclick="scrollToSection('surprise')">One last thing 😳</button>
 </section>
 
-<section class="memories">
-  <h2>Our Moments 📸</h2>
+<!-- 🎁 SURPRISE -->
+<section id="surprise" class="surprise center">
+  <h2>For You 💖</h2>
+  <p class="question">Will you be my Valentine? ❤️</p>
 
-  <img src="photo1.jpg">
-  <p>This day I knew I was doomed 💘</p>
+  <div class="buttons">
+    <button class="yes-btn" onclick="yesClicked()">YES 💘</button>
+    <button class="no-btn" id="noBtn">NO 💔</button>
+  </div>
+
+  <p id="finalMessage"></p>
 </section>
 
-<section class="surprise">
-  <h2>One Last Thing 😳</h2>
-  <button onclick="showLove()">Click for surprise 🎁</button>
-  <p id="surpriseText"></p>
-</section>
-
-<audio autoplay loop>
-  <source src="music.mp3" type="audio/mpeg">
-</audio>
+<script src="script.js"></script>
+</body>
+</html>
